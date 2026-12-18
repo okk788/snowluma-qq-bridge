@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -e
+cd "$(dirname "$0")"
+# 在这里填你的配置（或改成 source .env），不要把填好的脚本提交到 Git
+export OWNER_QQ=123456789
+export ONEBOT_WS_URL=ws://127.0.0.1:3001
+export ONEBOT_ACCESS_TOKEN=
+export ENABLE_OWNER_COMMANDS=0
+python3 -c "import websockets" 2>/dev/null || pip install -r requirements.txt
+python3 qq_bridge.py

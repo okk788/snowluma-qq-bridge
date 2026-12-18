@@ -1,0 +1,11 @@
+@echo off
+chcp 65001 >nul
+cd /d %~dp0
+rem 在这里填你的配置（或改成从 .env 读取），不要把填好的 .bat 提交到 Git
+set OWNER_QQ=123456789
+set ONEBOT_WS_URL=ws://127.0.0.1:3001
+set ONEBOT_ACCESS_TOKEN=
+set ENABLE_OWNER_COMMANDS=0
+python -c "import websockets" 2>nul || pip install -r requirements.txt
+python qq_bridge.py
+pause

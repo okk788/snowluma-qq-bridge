@@ -1,0 +1,15 @@
+# 配置与密钥
+.env
+*.env
+!.env.example
+
+# 运行时文件（含聊天内容，不要提交）
+qq-alert.txt
+qq-queue.txt
+qq-cmd.txt
+stop-brush.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
